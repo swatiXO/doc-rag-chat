@@ -26,7 +26,7 @@ def build_messages(question, passages, history=()):
 
 def stream_answer(messages):
     payload = {
-        "model": settings.OLLAMA_MODEL, "messages": messages, "stream": True, "think": False,
+        "model": settings.OLLAMA_MODEL, "messages": messages, "stream": True,
         "options": {"temperature": 0.1, "num_ctx": 8192},
     }
     try:
@@ -39,6 +39,8 @@ def stream_answer(messages):
                 part = json.loads(line)
                 if part.get("error"):
                     raise LLMError(part["error"])
+                # Reasoning models send their thoughts in a separate "thinking" field, which is not shown.
+                # Setting think=False makes some of them (qwen3:4b) write those thoughts into the answer instead.
                 token = part.get("message", {}).get("content")
                 if token:
                     yield token

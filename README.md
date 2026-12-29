@@ -56,6 +56,7 @@ The first version worked, but had problems a demo doesn't show:
 
 ## Known limits
 
+- Answers are slow without a GPU: about 80 seconds on the CPU of the test PC.
 - The model can still be wrong or cite the wrong passage. The passages are shown so you can check.
 - Clearing your cookies loses access to your documents.
 - Files are indexed during the upload, so long scanned PDFs are slow. Limits: 10 MB, 200 pages, 20 scanned pages.

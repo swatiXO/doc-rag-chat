@@ -1,4 +1,5 @@
 import io
+import json
 
 import httpx
 import pytest
@@ -66,3 +67,14 @@ def test_llm_connection_failure_is_reported(monkeypatch):
     monkeypatch.setattr(httpx, "stream", refuse)
     with pytest.raises(llm.LLMError):
         list(llm.stream_answer([]))
+
+
+def test_reasoning_is_kept_out_of_the_answer(monkeypatch):
+    lines = ['{"message": {"content": "", "thinking": "Hmm, the user wants"}}', '{"message": {"content": "500 cycles [1]."}}']
+
+    def handler(request):
+        assert "think" not in json.loads(request.content)
+        return httpx.Response(200, text="\n".join(lines))
+    client = httpx.Client(transport=httpx.MockTransport(handler))
+    monkeypatch.setattr(httpx, "stream", client.stream)
+    assert "".join(llm.stream_answer([])) == "500 cycles [1]."

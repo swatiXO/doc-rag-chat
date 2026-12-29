@@ -60,7 +60,7 @@ $('ask').addEventListener('submit', async (event) => {
   button.disabled = true;
   $('question').value = '';
   addMessage('user', question);
-  const { box, p } = addMessage('assistant', '…');
+  const { box, p } = addMessage('assistant', 'Thinking…');
   try {
     const response = await post(`/documents/${documentId}/ask/`, new URLSearchParams({ question }));
     if (!response.ok) { p.textContent = await errorFrom(response); return; }
