@@ -1,0 +1,21 @@
+Workshop Handbook (a made-up document for testing)
+
+Opening hours. The workshop is open from 8:00 to 17:00, Monday to Friday. On Saturdays it closes at 13:00. It is closed on Sundays and public holidays.
+
+Machine booking. Each injection moulding machine must be booked at least two working days in advance. A booking lasts four hours. Bookings that are not used within thirty minutes of the start time are released to the next person on the waiting list.
+
+Safety equipment. Safety glasses and closed shoes are required everywhere in the workshop. Heat-resistant gloves must be worn when opening a mould or handling parts that have just been ejected. Hearing protection is needed near the granulator.
+
+Mould temperature. For polypropylene, keep the mould between 20 and 60 degrees Celsius. For polycarbonate, use 80 to 120 degrees Celsius. A mould that is too cold can cause poor surface finish and short shots.
+
+Drying material. Polycarbonate absorbs water from the air and must be dried for four hours at 120 degrees Celsius before moulding. Polypropylene normally does not need drying.
+
+Defects. Sink marks usually mean the holding pressure is too low or the part is too thick. Warpage is often caused by uneven cooling. Flash appears when the clamping force is too low or the mould surfaces are worn.
+
+Reporting accidents. Report every injury to the shift supervisor immediately, even a small one. The supervisor records it in the accident book the same day.
+
+Maintenance. Moulds are cleaned after every 500 cycles. The hydraulic oil is changed once a year, in January.
+
+Visitors. Visitors must sign in at the front desk and stay with a member of staff at all times. Photography is not allowed without written permission from the workshop manager.
+
+Waste. Clean plastic scrap goes into the green bins and is ground for reuse. Contaminated scrap goes into the black bins.

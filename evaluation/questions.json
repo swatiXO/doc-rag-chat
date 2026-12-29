@@ -1,0 +1,16 @@
+[
+  {"question": "When does the workshop close on Saturday?", "expect": "closes at 13:00"},
+  {"question": "How far ahead do I need to reserve a machine?", "expect": "two working days"},
+  {"question": "What happens if I am late for my slot?", "expect": "thirty minutes"},
+  {"question": "What should I wear on my hands when taking out hot parts?", "expect": "Heat-resistant gloves"},
+  {"question": "How hot should the tool be for PC plastic?", "expect": "80 to 120"},
+  {"question": "Do I have to dry polypropylene?", "expect": "does not need drying"},
+  {"question": "Why does my part bend after cooling?", "expect": "Warpage"},
+  {"question": "What causes thin extra plastic at the edges of a part?", "expect": "Flash appears"},
+  {"question": "Who do I tell if I cut my finger?", "expect": "shift supervisor"},
+  {"question": "How often are the moulds cleaned?", "expect": "500 cycles"},
+  {"question": "Can guests take pictures?", "expect": "written permission"},
+  {"question": "Where do I put dirty scrap?", "expect": "black bins"},
+  {"question": "ورکشاپ ہفتے کے دن کب بند ہوتی ہے؟", "expect": "closes at 13:00"},
+  {"question": "حادثے کی اطلاع کس کو دینی ہے؟", "expect": "shift supervisor"}
+]

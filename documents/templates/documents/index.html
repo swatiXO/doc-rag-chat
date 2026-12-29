@@ -1,0 +1,30 @@
+{% load static %}<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Document chat</title>
+  <link rel="stylesheet" href="{% static 'documents/style.css' %}">
+</head>
+<body>
+<main>
+  <h1>Document chat</h1>
+  <p class="lead">Upload a PDF, Word or text file, then ask about it. Every answer shows the passages it was given.</p>
+  <form id="upload">
+    {% csrf_token %}
+    <label for="file">Document (up to 10 MB)</label>
+    <div class="row"><input id="file" name="file" type="file" accept=".pdf,.docx,.txt" required><button>Upload</button></div>
+  </form>
+  <p id="status" role="status"></p>
+  <section id="chat" hidden>
+    <div class="row between"><h2 id="title"></h2><button id="delete" type="button" class="quiet">Delete document</button></div>
+    <div id="messages" aria-live="polite"></div>
+    <form id="ask">
+      <label for="question">Question</label>
+      <div class="row"><input id="question" maxlength="1000" autocomplete="off" required><button>Ask</button></div>
+    </form>
+  </section>
+</main>
+<script src="{% static 'documents/app.js' %}"></script>
+</body>
+</html>

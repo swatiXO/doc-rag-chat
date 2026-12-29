@@ -1,0 +1,17 @@
+name: tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # The tests use a stand-in embedder, so the large model packages are not installed.
+      - run: pip install "Django>=5.2,<7" python-dotenv httpx numpy faiss-cpu pypdf pypdfium2 python-docx pytesseract Pillow pytest pytest-django
+      - run: python -m pytest -q
+        env:
+          DJANGO_DEBUG: "true"
