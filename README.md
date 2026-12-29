@@ -2,7 +2,7 @@
 
 Upload a PDF, Word or text file and ask questions about it, in English or Urdu. Every answer shows the passages the model was given, so you can check it. Everything runs on your own machine.
 
-[Add a screenshot here]
+![An answer with its source passages](docs/chat.png)
 
 ## How it works
 
